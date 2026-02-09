@@ -2,6 +2,10 @@ const express = require("express");
 const app = express();
 
 app.use(express.json());
+const cors = require("cors");
+app.use(cors());
+
+
 
 const todoRoutes = require("./routes/todoRoutes");
 app.use("/todos", todoRoutes);
